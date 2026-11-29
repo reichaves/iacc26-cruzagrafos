@@ -25,3 +25,4 @@ html, body { margin: 0; height: 100%; background: #0d0f11; color: #eceef0; font:
 /* notes open: the slide shrinks to the left instead of being covered */
 body.notes-open .deck { right: min(460px, 92vw); }
 body.notes-open .frame { width: min(100%, calc((100vh - 64px) * 16 / 9)); }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

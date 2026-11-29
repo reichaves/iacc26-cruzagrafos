@@ -14,5 +14,7 @@ Site: https://reichaves.github.io/iacc26-cruzagrafos/
 
 Static HTML, CSS and JavaScript with no dependencies. The pages are generated; do not edit them by hand.
 
+Author: Reinaldo Chaves (Abraji), https://github.com/reichaves
+
 CruzaGrafos is a project of Abraji and Brasil.IO. Case reporting: Fábio Bispo, InfoAmazonia.
 Every example comes from public records and published reporting. Appearing in a graph is not evidence of wrongdoing.
