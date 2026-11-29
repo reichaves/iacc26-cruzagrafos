@@ -384,3 +384,5 @@ details.acc p { margin: 0 0 18px 44px; color: var(--text); }
   .chain-sticky .chain::-webkit-scrollbar { display: none; }
   .chain-sticky .chain li { flex: none; }
 }
+/* 5 patterns / 6 Abraji areas: three columns, so no card is left alone on the last row */
+.grid4.g3 { grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }

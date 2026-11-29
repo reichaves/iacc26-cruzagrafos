@@ -102,6 +102,13 @@
     });
     if (q) q.addEventListener("input", apply);
   }
+  // desktop "The story" submenu closes on outside click and Escape
+  var sub = document.querySelector(".nav details");
+  if (sub) {
+    document.addEventListener("click", function (e) { if (sub.open && !sub.contains(e.target)) sub.open = false; });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && sub.open) { sub.open = false; sub.querySelector("summary").focus(); } });
+  }
+
   // mobile drawer (native <dialog>)
   var drawer = document.querySelector("[data-drawer]");
   var openBtn = document.querySelector("[data-menu-open]");
