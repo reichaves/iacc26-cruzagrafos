@@ -39,6 +39,7 @@
   });
   document.querySelectorAll("[data-share]").forEach(function (b) {
     if (!navigator.share) { b.hidden = true; return; }
+    b.hidden = false;
     b.addEventListener("click", function () { navigator.share({ title: document.title, url: b.dataset.share || location.href }).catch(function () {}); });
   });
 
