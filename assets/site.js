@@ -8,11 +8,15 @@
 
   // theme
   var btn = document.querySelector("[data-theme-toggle]");
-  if (btn) btn.addEventListener("click", function () {
-    var dark = doc.dataset.theme ? doc.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
-    doc.dataset.theme = dark ? "light" : "dark";
-    store("iacc26-theme", doc.dataset.theme);
-  });
+  function isDark() { return doc.dataset.theme ? doc.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches; }
+  if (btn) {
+    btn.setAttribute("aria-pressed", String(isDark()));
+    btn.addEventListener("click", function () {
+      doc.dataset.theme = isDark() ? "light" : "dark";
+      store("iacc26-theme", doc.dataset.theme);
+      btn.setAttribute("aria-pressed", String(isDark()));
+    });
+  }
 
   // keep the current section visible in the horizontally scrolling nav
   var cur = document.querySelector('.nav a[aria-current="page"]');
