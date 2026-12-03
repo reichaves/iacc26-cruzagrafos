@@ -6,7 +6,7 @@ Crime and Public Contracts".
 
 Site: https://reichaves.github.io/iacc26-cruzagrafos/
 
-- English, Portuguese and Spanish (the Spanish translation is under review).
+- English, Portuguese and Spanish.
 - The case (Frigo 10, Roraima), what CruzaGrafos is, an eight-step method, a checklist for your country,
   a toolkit of open resources, responsible use.
 - `/en/present/` and `/pt/present/`: the session slides, with speaker notes (N), QR code (Q) and full screen (F).
